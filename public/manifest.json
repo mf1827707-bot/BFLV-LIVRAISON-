@@ -1,0 +1,17 @@
+{
+  "name": "BFLV Livraison",
+  "short_name": "BFLV Livraison",
+  "description": "BFLV Livraison",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ea580c",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='25' fill='%23ea580c'/><text x='50' y='65' font-size='50' font-family='sans-serif' font-weight='900' fill='white' text-anchor='middle'>B</text></svg>",
+      "sizes": "192x192 512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "BFLV LIVRAISON ",
+  "description": "BFLV livraison est une appli de vente et de livraison pour les  grande entreprises comme pour les petits entreprises et pour les particuliers cherchant des services de transport locaux rapides et fiables.BFLV aide les entreprise a ambocher des livreurs professionnels et un prix accesible a tous avec une interface intuitive et un suivi en temps réel.\nAvec BFLV vous n\u0027avez plus besoin de sortir chez pour aller a la boutique,les boutique vient à vous grâce à notre système de livraison à la demande efficace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,252 @@
+// 21 Selected African & Partner Countries & Top Languages for BFLV
+import { LanguageItem } from './types';
+
+export const AFRICAN_21_LANGUAGES: LanguageItem[] = [
+  // 1. Sénégal (Wolof)
+  {
+    code: 'wo',
+    name: 'Wolof (Sénégal & Gambie)',
+    nativeName: 'Wolof',
+    flag: '🇸🇳',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Officiel BFLV 🇸🇳',
+    speakersCountApprox: '16M+ locuteurs',
+  },
+  // 2. Arabie Saoudite (Arabe / المملكة العربية السعودية)
+  {
+    code: 'sa_ar',
+    name: 'Arabe (Arabie Saoudite & Golfe)',
+    nativeName: 'العربية (المملكة العربية السعودية)',
+    flag: '🇸🇦',
+    region: 'Afrique',
+    isRTL: true,
+    isAvailable: true,
+    statusBadge: 'Arabie Saoudite 🇸🇦 (RTL)',
+    speakersCountApprox: '38M+ locuteurs',
+  },
+  // 3. Nigéria (Haoussa) -> Unique top African language: Hausa (plus célèbre et parlé)
+  {
+    code: 'ha',
+    name: 'Haoussa (Nigéria & Niger)',
+    nativeName: 'Harshen Hausa',
+    flag: '🇳🇬',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Nigéria & Sahel 🇳🇬',
+    speakersCountApprox: '85M+ locuteurs',
+  },
+  // 4. Mali (Bambara)
+  {
+    code: 'bm',
+    name: 'Bambara (Mali)',
+    nativeName: 'Bamanankan',
+    flag: '🇲🇱',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Mali 🇲🇱',
+    speakersCountApprox: '15M+ locuteurs',
+  },
+  // 5. Guinée (Pulaar / Peul)
+  {
+    code: 'ff',
+    name: 'Pulaar / Peul (Guinée, Sénégal, Mali)',
+    nativeName: 'Fulfulde / Pulaar',
+    flag: '🇬🇳',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Guinée & Ouest 🇬🇳',
+    speakersCountApprox: '40M+ locuteurs',
+  },
+  // 6. Côte d'Ivoire (Français Ivoirien & Dioula)
+  {
+    code: 'ci_fr',
+    name: 'Français Ivoirien / Dioula (Côte d\'Ivoire)',
+    nativeName: 'Français de Côte d\'Ivoire',
+    flag: '🇨🇮',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Côte d\'Ivoire 🇨🇮',
+    speakersCountApprox: '28M+ locuteurs',
+  },
+  // 7. RD Congo & Congo (Lingala)
+  {
+    code: 'ln',
+    name: 'Lingala (RD Congo & Congo)',
+    nativeName: 'Lingála',
+    flag: '🇨🇩',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'RD Congo & Congo 🇨🇩',
+    speakersCountApprox: '45M+ locuteurs',
+  },
+  // 8. Cameroun (Français & Pidgin Camerounais)
+  {
+    code: 'cm_fr',
+    name: 'Cameroun (Français & Pidgin)',
+    nativeName: 'Français Camerounais / Kamtok',
+    flag: '🇨🇲',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Cameroun 🇨🇲',
+    speakersCountApprox: '25M+ locuteurs',
+  },
+  // 9. Ghana (Twi / Akan)
+  {
+    code: 'tw',
+    name: 'Twi / Akan (Ghana)',
+    nativeName: 'Twi / Akan',
+    flag: '🇬🇭',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Ghana 🇬🇭',
+    speakersCountApprox: '18M+ locuteurs',
+  },
+  // 10. Kenya & Tanzanie (Swahili)
+  {
+    code: 'sw',
+    name: 'Swahili / Kiswahili (Kenya, Tanzanie, Ouganda)',
+    nativeName: 'Kiswahili',
+    flag: '🇰🇪',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Afrique de l\'Est 🇰🇪🇹🇿',
+    speakersCountApprox: '150M+ locuteurs',
+  },
+  // 11. Afrique du Sud (isiZulu / Zoulou)
+  {
+    code: 'zu',
+    name: 'Zoulou (Afrique du Sud)',
+    nativeName: 'isiZulu',
+    flag: '🇿🇦',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Afrique du Sud 🇿🇦',
+    speakersCountApprox: '28M+ locuteurs',
+  },
+  // 12. Maroc & Maghreb (Darija / Arabe Marocain)
+  {
+    code: 'ary',
+    name: 'Arabe Marocain / Darija (Maroc)',
+    nativeName: 'الدارجة المغربية',
+    flag: '🇲🇦',
+    region: 'Afrique',
+    isRTL: true,
+    isAvailable: true,
+    statusBadge: 'Maroc 🇲🇦 (RTL)',
+    speakersCountApprox: '37M+ locuteurs',
+  },
+  // 13. Algérie (Arabe Algérien / Français)
+  {
+    code: 'dz_ar',
+    name: 'Arabe Algérien (Algérie)',
+    nativeName: 'العربية الجزائرية',
+    flag: '🇩🇿',
+    region: 'Afrique',
+    isRTL: true,
+    isAvailable: true,
+    statusBadge: 'Algérie 🇩🇿 (RTL)',
+    speakersCountApprox: '44M+ locuteurs',
+  },
+  // 14. Tunisie (Arabe Tunisien)
+  {
+    code: 'tn_ar',
+    name: 'Arabe Tunisien (Tunisie)',
+    nativeName: 'العربية التونسية',
+    flag: '🇹🇳',
+    region: 'Afrique',
+    isRTL: true,
+    isAvailable: true,
+    statusBadge: 'Tunisie 🇹🇳 (RTL)',
+    speakersCountApprox: '12M+ locuteurs',
+  },
+  // 15. Égypte (Arabe Égyptien / Masri)
+  {
+    code: 'arz',
+    name: 'Arabe Égyptien (Égypte)',
+    nativeName: 'اللغة المصرية العامية',
+    flag: '🇪🇬',
+    region: 'Afrique',
+    isRTL: true,
+    isAvailable: true,
+    statusBadge: 'Égypte 🇪🇬 (RTL)',
+    speakersCountApprox: '105M+ locuteurs',
+  },
+  // 16. Éthiopie (Amharique)
+  {
+    code: 'am',
+    name: 'Amharique (Éthiopie)',
+    nativeName: 'አማርኛ',
+    flag: '🇪🇹',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Éthiopie 🇪🇹',
+    speakersCountApprox: '35M+ locuteurs',
+  },
+  // 17. Madagascar (Malgache)
+  {
+    code: 'mg',
+    name: 'Malgache (Madagascar)',
+    nativeName: 'Fiteny Malagasy',
+    flag: '🇲🇬',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Madagascar 🇲🇬',
+    speakersCountApprox: '28M+ locuteurs',
+  },
+  // 18. Rwanda (Kinyarwanda)
+  {
+    code: 'rw',
+    name: 'Kinyarwanda (Rwanda)',
+    nativeName: 'Ikinyarwanda',
+    flag: '🇷🇼',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Rwanda 🇷🇼',
+    speakersCountApprox: '13M+ locuteurs',
+  },
+  // 19. Angola & Mozambique (Portugais Africain)
+  {
+    code: 'ao_pt',
+    name: 'Português Africano (Angola & Mozambique)',
+    nativeName: 'Português de Angola e Moçambique',
+    flag: '🇦🇴',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Angola & Mozambique 🇦🇴🇲🇿',
+    speakersCountApprox: '35M+ locuteurs',
+  },
+  // 20. Burkina Faso (Mooré)
+  {
+    code: 'mos',
+    name: 'Mooré / Mossi (Burkina Faso)',
+    nativeName: 'Mòoré',
+    flag: '🇧🇫',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Burkina Faso 🇧🇫',
+    speakersCountApprox: '10M+ locuteurs',
+  },
+  // 21. Togo & Bénin (Fon / Éwé)
+  {
+    code: 'ee',
+    name: 'Éwé / Fon (Togo & Bénin)',
+    nativeName: 'Eʋegbe / Fɔngbe',
+    flag: '🇹🇬',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Togo & Bénin 🇹🇬🇧🇯',
+    speakersCountApprox: '8M+ locuteurs',
+  },
+  // 22. Gabon (Français Gabonais / Fang)
+  {
+    code: 'ga_fr',
+    name: 'Français Gabonais / Fang (Gabon)',
+    nativeName: 'Français du Gabon',
+    flag: '🇬🇦',
+    region: 'Afrique',
+    isAvailable: true,
+    statusBadge: 'Gabon 🇬🇦',
+    speakersCountApprox: '2.5M+ locuteurs',
+  },
+];
