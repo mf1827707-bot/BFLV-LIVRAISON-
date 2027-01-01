@@ -207,22 +207,7 @@ export const Header: React.FC = () => {
             <span>Fidélité</span>
           </button>
 
-          {/* BFLV Événementiel Quick Access Button */}
-          <button
-            onClick={() => navigateTo(currentScreen === 'bflv_event' ? 'home' : 'bflv_event')}
-            title="BFLV Événementiel (Mariages, Réceptions, Conférences, Buffets & Location)"
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-black transition-all cursor-pointer shadow-xs ${
-              currentScreen === 'bflv_event'
-                ? 'bg-gradient-to-r from-orange-600 via-amber-600 to-yellow-500 text-white ring-2 ring-orange-300'
-                : 'bg-gradient-to-r from-orange-50 to-amber-50 text-orange-950 border border-orange-300 hover:bg-orange-100'
-            }`}
-          >
-            <Crown className={`w-3.5 h-3.5 ${currentScreen === 'bflv_event' ? 'text-yellow-300' : 'text-orange-600'}`} />
-            <span className="font-extrabold tracking-tight">BFLV Événementiel</span>
-            <span className="hidden sm:inline-block text-[9px] px-1.5 py-0.2 rounded-full bg-orange-600 text-white font-black uppercase">
-              Premium
-            </span>
-          </button>
+
 
           {/* Enterprise Dashboard Quick Access Button */}
           <button
@@ -479,16 +464,7 @@ export const Header: React.FC = () => {
                     <QrCode className="w-3.5 h-3.5 text-orange-600" />
                     <span>🌟 Espace Sponsor & Influenceurs</span>
                   </button>
-                  <button
-                    onClick={() => {
-                      navigateTo('bflv_event');
-                      setShowRoleMenu(false);
-                    }}
-                    className="w-full px-4 py-1.5 text-xs text-left flex items-center gap-2 hover:bg-amber-50 hover:text-amber-800 font-bold text-amber-900 cursor-pointer"
-                  >
-                    <Crown className="w-3.5 h-3.5 text-amber-600" />
-                    <span>👑 Univers 2 : BFLV Événementiel (Traiteurs, Déco & Location)</span>
-                  </button>
+
                 </div>
 
                 {/* Profile & Navigation */}
@@ -591,34 +567,7 @@ export const Header: React.FC = () => {
       <div className="bg-slate-900 text-white border-t border-slate-800/80 overflow-x-auto scrollbar-none py-1.5 px-2 sm:px-4">
         <div className="max-w-7xl mx-auto flex items-center gap-1.5 sm:gap-2 min-w-max">
           {/* DUAL UNIVERSES SWITCHER */}
-          <div className="flex items-center gap-1 bg-slate-800/90 p-0.5 rounded-xl border border-slate-700/80 mr-1.5 shadow-xs">
-            <button
-              type="button"
-              onClick={() => navigateTo('home')}
-              className={`flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-black transition-all cursor-pointer ${
-                currentScreen !== 'bflv_event'
-                  ? 'bg-orange-600 text-white shadow-xs'
-                  : 'text-slate-300 hover:text-white hover:bg-slate-700/50'
-              }`}
-            >
-              <span>🛒 Univers 1 : Quotidien</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => navigateTo('bflv_event')}
-              className={`flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-black transition-all cursor-pointer ${
-                currentScreen === 'bflv_event'
-                  ? 'bg-gradient-to-r from-amber-500 to-orange-500 text-white shadow-xs ring-1 ring-amber-300'
-                  : 'text-amber-300 hover:text-white hover:bg-amber-500/20'
-              }`}
-            >
-              <Crown className="w-3 h-3 text-amber-300" />
-              <span>👑 Univers 2 : Événementiel</span>
-              <span className="text-[9px] px-1 py-0.2 rounded bg-amber-400 text-slate-950 font-black">
-                PRO
-              </span>
-            </button>
-          </div>
+
 
           <span className="text-[10px] uppercase font-black tracking-wider text-orange-400 pl-1 pr-1 hidden lg:inline-flex items-center gap-1">
             <Sparkles className="w-3 h-3 text-amber-300" />

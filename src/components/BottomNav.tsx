@@ -68,20 +68,7 @@ export const BottomNav: React.FC = () => {
           <span className="text-[10px] leading-tight font-bold">{t('nav.home', 'Accueil')}</span>
         </button>
 
-        {/* 2. Univers 2 : BFLV Événementiel */}
-        <button
-          onClick={() => navigateTo('bflv_event')}
-          className={`flex-1 relative flex flex-col items-center justify-center gap-0.5 py-1 px-1 rounded-xl transition-all cursor-pointer ${
-            currentScreen === 'bflv_event'
-              ? 'text-amber-600 font-black'
-              : 'text-slate-600 hover:text-slate-900'
-          }`}
-          title="BFLV Événementiel"
-        >
-          <Crown className={`w-4.5 h-4.5 ${currentScreen === 'bflv_event' ? 'text-amber-600' : 'text-amber-500'}`} />
-          <span className="text-[10px] leading-tight font-bold">Événements</span>
-          <span className="absolute top-0.5 right-2 w-1.5 h-1.5 rounded-full bg-amber-500" />
-        </button>
+
 
         {/* 3. Suivi Commande GPS */}
         <button

@@ -437,60 +437,7 @@ export const ClientHomeScreen: React.FC = () => {
 
       {/* Main Content Container */}
       <div className="max-w-5xl mx-auto px-4 pt-4">
-        {/* DUAL UNIVERSES FLAGSHIP PRESENTATION CARD */}
-        <div className="mb-4 bg-gradient-to-r from-slate-900 via-orange-950 to-slate-900 rounded-3xl p-4 sm:p-5 text-white border-2 border-orange-500/40 shadow-xl relative overflow-hidden">
-          <div className="absolute -top-12 -right-12 w-48 h-48 bg-orange-600/20 rounded-full blur-2xl pointer-events-none" />
-          <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
-            <div className="space-y-1.5 max-w-2xl">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-orange-600 text-white text-[10px] font-black uppercase tracking-wider">
-                  <Crown className="w-3 h-3 text-yellow-300" />
-                  Nouveau Service Premium
-                </span>
-                <span className="text-[11px] font-bold text-orange-200">
-                  Deux grands univers réunis sur BFLV Livraison
-                </span>
-              </div>
-              <h3 className="text-base sm:text-lg font-black tracking-tight text-white flex items-center gap-2">
-                <span>Univers 1 (Quotidien) & Univers 2 (BFLV Événementiel)</span>
-              </h3>
-              <p className="text-xs text-slate-300 leading-relaxed font-medium">
-                Besoin d'un buffet pour 50 personnes, d'un gâteau de mariage, de composition florale ou de 100 chaises et tables en location ? Commandez directement auprès de nos traiteurs et décorateurs certifiés avec livraisons programmées par camionnettes BFLV.
-              </p>
-            </div>
 
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 flex-shrink-0">
-              <button
-                type="button"
-                onClick={() => navigateTo('bflv_event')}
-                className="flex items-center justify-center gap-2 px-4 py-2.5 rounded-2xl bg-gradient-to-r from-orange-500 via-amber-500 to-yellow-500 hover:from-orange-600 hover:to-amber-600 text-slate-950 font-black text-xs sm:text-sm shadow-lg shadow-orange-500/30 transition-all hover:scale-105 active:scale-95 cursor-pointer"
-              >
-                <Crown className="w-4 h-4 text-slate-950" />
-                <span>Ouvrir BFLV Événementiel</span>
-                <ArrowRight className="w-4 h-4 text-slate-950" />
-              </button>
-            </div>
-          </div>
-
-          <div className="mt-3 pt-3 border-t border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-2 text-[11px] font-semibold text-slate-300">
-            <div className="flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-emerald-400" />
-              <span>Mariages & Baptêmes</span>
-            </div>
-            <div className="flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-amber-400" />
-              <span>Conférences Islamiques & Pros</span>
-            </div>
-            <div className="flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-orange-400" />
-              <span>Traiteurs & Pâtisseries</span>
-            </div>
-            <div className="flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-purple-400" />
-              <span>Location Mobilier & Vaisselle</span>
-            </div>
-          </div>
-        </div>
 
         {/* Top Smart Search Bar with Geolocation, Voice Assistant & Quick Action */}
         <div className="bg-white rounded-3xl p-3 sm:p-4 border-2 border-slate-200/90 shadow-lg mb-4 space-y-3">

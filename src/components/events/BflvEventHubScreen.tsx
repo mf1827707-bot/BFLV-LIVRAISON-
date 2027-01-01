@@ -699,7 +699,7 @@ export const BflvEventHubScreen: React.FC = () => {
               return (
                 <div
                   key={cat.id}
-                  onClick={() => handleOpenPlannerWithCategory(cat.id)}
+                  onClick={() => handleOpenPlannerWithCategory(cat.id as any)}
                   className={`p-3.5 rounded-2xl border transition-all cursor-pointer relative group flex flex-col justify-between ${
                     isSelected
                       ? 'bg-orange-50/90 border-orange-500 shadow-md ring-2 ring-orange-500/30'

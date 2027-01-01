@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useApp } from '../../context/AppContext';
 import { BflvDiscussionChatScreen } from './BflvDiscussionChatScreen';
+import { INITIAL_CONVERSATIONS } from '../../data/discussionInitialData';
 import {
   MessageSquare,
   Search,
@@ -21,7 +22,7 @@ interface BflvDiscussionListScreenProps {
 }
 
 export const BflvDiscussionListScreen: React.FC<BflvDiscussionListScreenProps> = ({ onBack }) => {
-  const { conversations, currentUser, selectedCountry, navigateTo } = useApp();
+  const { conversations, currentUser, selectedCountry, navigateTo, resetConversations, showToast } = useApp();
   const currencySymbol = selectedCountry?.currencySymbol || 'FCFA';
 
   const isVendor = currentUser?.role === 'entreprise';
@@ -30,6 +31,12 @@ export const BflvDiscussionListScreen: React.FC<BflvDiscussionListScreenProps> =
   const [activeTab, setActiveTab] = useState<'all' | 'unread' | 'vendors' | 'clients' | 'offers' | 'archived'>('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [activeChatConvId, setActiveChatConvId] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!conversations || conversations.length === 0) {
+      resetConversations();
+    }
+  }, [conversations]);
 
   if (activeChatConvId) {
     return (
@@ -41,7 +48,8 @@ export const BflvDiscussionListScreen: React.FC<BflvDiscussionListScreenProps> =
   }
 
   // Filter conversations based on user role and tab
-  const relevantConversations = conversations.filter((conv) => {
+  const listToUse = conversations && conversations.length > 0 ? conversations : INITIAL_CONVERSATIONS;
+  const relevantConversations = listToUse.filter((conv) => {
     if (isVendor) {
       return myEnterpriseId ? conv.enterpriseId === myEnterpriseId : true;
     } else {
@@ -207,11 +215,21 @@ export const BflvDiscussionListScreen: React.FC<BflvDiscussionListScreenProps> =
         <div className="bg-white rounded-3xl border border-slate-200/90 shadow-sm overflow-hidden divide-y divide-slate-100">
           {filteredConversations.length === 0 ? (
             <div className="p-12 text-center space-y-3">
-              <MessageSquare className="w-12 h-12 text-slate-300 mx-auto" />
-              <p className="text-sm font-bold text-slate-700">Aucune conversation trouvée.</p>
-              <p className="text-xs text-slate-400">
-                Contactez un vendeur depuis une fiche produit ou une boutique pour lancer une discussion.
+              <MessageSquare className="w-12 h-12 text-orange-600 mx-auto animate-bounce" />
+              <p className="text-sm font-black text-slate-900">Aucune conversation trouvée.</p>
+              <p className="text-xs text-slate-500 max-w-sm mx-auto">
+                Cliquez ci-dessous pour charger instantanément les conversations de test et commencer à discuter et négocier les prix avec les vendeurs BFLV !
               </p>
+              <button
+                type="button"
+                onClick={() => {
+                  resetConversations();
+                  showToast('💬 Conversations BFLV rechargées avec succès !');
+                }}
+                className="mt-3 px-5 py-2.5 bg-orange-600 hover:bg-orange-700 text-white font-black text-xs rounded-2xl shadow-lg shadow-orange-600/30 transition-all cursor-pointer inline-flex items-center gap-2"
+              >
+                <span>🔄 Charger les discussions de test & Négociations</span>
+              </button>
             </div>
           ) : (
             filteredConversations.map((conv) => {

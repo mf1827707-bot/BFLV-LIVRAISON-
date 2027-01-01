@@ -11,60 +11,12 @@ import {
 } from '../types';
 
 export const INITIAL_WALLET: BflvWallet = {
-  userId: 'usr_client_1',
-  balance: 35000,
+  userId: 'usr_admin_1',
+  balance: 0,
   currency: 'FCFA',
-  promotionalCredits: 5000,
-  totalCashbackEarned: 4200,
-  transactions: [
-    {
-      id: 'tx_wal_1',
-      type: 'rechargement',
-      amount: 25000,
-      description: 'Recharge par Wave Mobile Money',
-      reference: 'WAVE-TOPUP-2026-8812',
-      date: '2026-02-18T10:30:00Z',
-      status: 'complete',
-    },
-    {
-      id: 'tx_wal_2',
-      type: 'bonus',
-      amount: 5000,
-      description: 'Crédit de Bienvenue & Parrainage BFLV',
-      reference: 'BFLV-BONUS-WELCOME',
-      date: '2026-02-18T10:35:00Z',
-      status: 'complete',
-    },
-    {
-      id: 'tx_wal_3',
-      type: 'paiement_commande',
-      amount: -12500,
-      description: 'Paiement commande CMD-BFLV-2026-1001',
-      reference: 'WAL-PAY-CMD-1001',
-      date: '2026-02-19T14:15:00Z',
-      status: 'complete',
-      orderId: 'ord_1',
-    },
-    {
-      id: 'tx_wal_4',
-      type: 'cashback',
-      amount: 1250,
-      description: 'Cashback fidélité BFLV 10%',
-      reference: 'CASHBACK-CMD-1001',
-      date: '2026-02-19T14:45:00Z',
-      status: 'complete',
-      orderId: 'ord_1',
-    },
-    {
-      id: 'tx_wal_5',
-      type: 'rechargement',
-      amount: 15000,
-      description: 'Recharge par Carte Bancaire Visa',
-      reference: 'CB-TOPUP-2026-9934',
-      date: '2026-02-21T09:00:00Z',
-      status: 'complete',
-    },
-  ],
+  promotionalCredits: 0,
+  totalCashbackEarned: 0,
+  transactions: [],
 };
 
 export const INITIAL_LOYALTY_REWARDS: LoyaltyReward[] = [

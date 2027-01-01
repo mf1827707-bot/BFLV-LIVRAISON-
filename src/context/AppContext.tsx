@@ -529,6 +529,7 @@ interface AppContextType {
   respondToPriceOffer: (conversationId: string, messageId: string, action: 'accept' | 'reject' | 'counter', counterPrice?: number) => void;
   markConversationAsRead: (conversationId: string, userRole: 'client' | 'entreprise') => void;
   archiveConversation: (conversationId: string, userRole: 'client' | 'entreprise', archive: boolean) => void;
+  resetConversations: () => void;
 
   // Toast / System messages
   toastMessage: string | null;
@@ -985,6 +986,13 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }));
 
     return newConvId;
+  };
+
+  const resetConversations = () => {
+    setConversations(INITIAL_CONVERSATIONS);
+    setMessages(INITIAL_MESSAGES);
+    saveStorage('bflv_conversations_v1', INITIAL_CONVERSATIONS);
+    saveStorage('bflv_messages_v1', INITIAL_MESSAGES);
   };
 
   const sendMessage = (
@@ -4844,6 +4852,7 @@ Clauses adaptées: Respect strict des exigences opérationnelles convenues entre
         respondToPriceOffer,
         markConversationAsRead,
         archiveConversation,
+        resetConversations,
         toastMessage,
         showToast,
       }}

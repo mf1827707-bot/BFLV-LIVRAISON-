@@ -29,7 +29,6 @@ import { WalletScreen } from './components/WalletScreen';
 import { LoyaltyScreen } from './components/LoyaltyScreen';
 import { LogisticsNetworkScreen } from './components/LogisticsNetworkScreen';
 import { BflvPlusScreen } from './components/BflvPlusScreen';
-import { BflvEventHubScreen } from './components/events/BflvEventHubScreen';
 import { BflvDiscussionListScreen } from './components/discussion/BflvDiscussionListScreen';
 import { AiAssistantModal } from './components/AiAssistantModal';
 import { PushNotificationBanner } from './components/notifications/PushNotificationBanner';
@@ -92,7 +91,6 @@ const AppContent: React.FC = () => {
           {currentScreen === 'loyalty' && <LoyaltyScreen />}
           {currentScreen === 'bflv_plus' && <BflvPlusScreen />}
           {currentScreen === 'logistics_network' && <LogisticsNetworkScreen />}
-          {currentScreen === 'bflv_event' && <BflvEventHubScreen />}
           {currentScreen === 'bflv_discussion' && <BflvDiscussionListScreen />}
           {currentScreen === 'ai_assistant' && <AiAssistantModal onClose={() => {}} />}
 
@@ -123,7 +121,6 @@ const AppContent: React.FC = () => {
             'loyalty',
             'bflv_plus',
             'logistics_network',
-            'bflv_event',
             'bflv_discussion',
             'ai_assistant',
           ].includes(currentScreen) && <ClientHomeScreen />}
